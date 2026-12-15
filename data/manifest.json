@@ -4,7 +4,7 @@
     "Justin",
     "Travis"
   ],
-  "episode_count":833,
+  "episode_count":835,
   "episodes":[
     {
       "id":1,
@@ -4170,6 +4170,16 @@
       "id":840,
       "title":"Martin Short, Shaq Tall",
       "date":"2026-11-16"
+    },
+    {
+      "id":841,
+      "title":"Circle Back Around on Earth's Butt",
+      "date":"2026-11-23"
+    },
+    {
+      "id":842,
+      "title":"Good Luck Catching a Mountain Mime!",
+      "date":"2026-12-01"
     }
   ]
 }
